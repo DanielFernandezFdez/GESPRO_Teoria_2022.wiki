@@ -35,7 +35,7 @@
 
 [Creación de diferentes perfiles](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Social#creaci%C3%B3n-de-diferentes-perfiles)
 
-#ACCESIBILIDAD
+# ACCESIBILIDAD
 [Descargas](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Accesibilidad#descargas)
 
 [Multidispositivo](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Accesibilidad#multidispositivo)
