@@ -28,3 +28,9 @@
 
 [Modificar la velocidad de reproducción](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Ajustes-de-v%C3%ADdeo#modificar-la-velocidad-de-reproducci%C3%B3n)
 
+# SOCIAL
+[Valoración](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Social#valoraci%C3%B3n)
+
+[Opción de Watch Together](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Social#opci%C3%B3n-de-watch-together)
+
+[Creación de diferentes perfiles](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Social#creaci%C3%B3n-de-diferentes-perfiles)
