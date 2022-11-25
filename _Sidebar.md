@@ -16,3 +16,15 @@
 [Buscador y recomendaciones de usuario](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Ajustes-de-men%C3%BA-y-pel%C3%ADculas#buscador-y-recomendaciones-de-usuario)
 
 [Catálogo principal e historial de reproducción](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Ajustes-de-men%C3%BA-y-pel%C3%ADculas#cat%C3%A1logo-principal-e-historial-de-reproducci%C3%B3n)
+
+# AJUSTES DE VIDEO
+[Ajustes de video](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Ajustes-de-v%C3%ADdeo#ajustes-de-video)
+
+[Reproducir vídeo y barra de reproducción](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Ajustes-de-v%C3%ADdeo#reproducir-v%C3%ADdeo-y-barra-de-reproducci%C3%B3n)
+
+[Cambiar el sonido del vídeo](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Ajustes-de-v%C3%ADdeo#cambiar-el-sonido-del-v%C3%ADdeo)
+
+[Modificar la calidad de la imagen](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Ajustes-de-v%C3%ADdeo#modificar-la-calidad-de-la-imagen)
+
+[Modificar la velocidad de reproducción](https://github.com/DanielFernandezFdez/GESPRO_Teoria_2022/wiki/Ajustes-de-v%C3%ADdeo#modificar-la-velocidad-de-reproducci%C3%B3n)
+
