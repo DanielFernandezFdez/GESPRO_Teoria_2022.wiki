@@ -15,5 +15,5 @@ Respecto al apartado social de la aplicación tenemos funcionalidades como:
 ## __Creación de diferentes perfiles__
 - Un usuario puede crear hasta un máximo de 5 perfiles en su cuenta si la desea compartir con más personas como amigos o familiares.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/116637692/203987799-645d8a40-e69d-4f31-aeec-1f76bd095a5b.png" width="300" height="300" />
+<img src="https://user-images.githubusercontent.com/116637692/203987799-645d8a40-e69d-4f31-aeec-1f76bd095a5b.png" width="500" height="300" />
 </p>
