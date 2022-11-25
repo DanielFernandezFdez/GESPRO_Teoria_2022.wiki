@@ -9,7 +9,7 @@ Respecto al apartado social de la aplicación tenemos funcionalidades como:
 ## __Opción de Watch Together__
 - Esta opción permite a dos usuarios con la aplicación instalada en sus dispositivos la sincronización para disfrutar de la serie o película de forma simultánea.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/116637692/203988802-64eb8dd2-b358-467d-bcd8-f82d5049616f.png" width="300" height="300" />
+<img src="https://user-images.githubusercontent.com/116637692/203988802-64eb8dd2-b358-467d-bcd8-f82d5049616f.png" width="400" height="300" />
 </p>
 
 ## __Creación de diferentes perfiles__
