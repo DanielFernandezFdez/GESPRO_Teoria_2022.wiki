@@ -1,6 +1,6 @@
 #### Descargas
 -Cabe la posibilidad de descargar el contenido multimedia para poder ser visualizado en caso de que no haya conexión a internet.
-![image|30](https://user-images.githubusercontent.com/116637692/203990659-2b5f0704-b457-4c1f-ad83-473e30cecead.png)
+![image|5](https://user-images.githubusercontent.com/116637692/203990659-2b5f0704-b457-4c1f-ad83-473e30cecead.png)
 
 #### Multidispositivo
 -Nuestra aplicación tiene la posibilidad de estar instalada en varios dispositivos con una misma cuenta y ser usada a la vez hasta un máximo de 5 dispositivos por cuenta.
