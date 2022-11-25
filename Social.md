@@ -3,7 +3,7 @@ Respecto al apartado social de la aplicación tenemos funcionalidades como:
 ## __Valoración__
 - Los usuarios podrán valorar las películas y compartir su valoración a través de la aplicación. Pueden valorar dando una puntuación o a través de comentario de texto si desean.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/116637692/203988173-0141f094-8e08-49d7-825c-5907954ce962.png" width="500" height="300" />
+<img src="https://user-images.githubusercontent.com/116637692/203988173-0141f094-8e08-49d7-825c-5907954ce962.png" width="500"  />
 </p>
 
 ## __Opción de Watch Together__
